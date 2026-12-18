@@ -1,0 +1,30 @@
+{
+  "name": "startcat",
+  "description": "Claude Code plugins for the tools made by Start.cat.",
+  "owner": {
+    "name": "Start.cat",
+    "url": "https://start.cat"
+  },
+  "plugins": [
+    {
+      "name": "tria",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/startcat/tria.git",
+        "path": "claude-plugin"
+      },
+      "description": "Write and improve your Lyncat Tria rules by talking to Claude.",
+      "homepage": "https://tria.lyn.cat"
+    },
+    {
+      "name": "agentic-pipelines",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/startcat/agentic-pipelines.git",
+        "path": "claude-plugin"
+      },
+      "description": "Create, edit and check agentic-pipelines from Claude Code.",
+      "homepage": "https://pipelines.start.cat"
+    }
+  ]
+}
