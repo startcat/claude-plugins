@@ -13,8 +13,9 @@ Our tools, explained to [Claude Code](https://code.claude.com), so you can use a
 
 They ask before doing anything that matters, and answer in the language you write in.
 
-If you added this marketplace from `startcat/agentic-pipelines`, add it again with the command above: it has the same
-name, so the plugin you have stays installed and is updated from here.
+If you had added this marketplace from `startcat/agentic-pipelines`, run `/plugin marketplace remove startcat` first:
+both have the same name, so this one can't be added while the old one is there. That also uninstalls the plugin, and the
+commands above put it back.
 
 Each plugin lives in the repo of its tool, next to the code it describes. Issues and changes go there; this repo is only
 the list.
